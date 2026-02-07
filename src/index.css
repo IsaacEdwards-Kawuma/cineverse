@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  --streamflix-bg: #0a0a0f;
+  --streamflix-card: #14141f;
+  --streamflix-red: #e50914;
+  --streamflix-red-hover: #f40612;
+  --streamflix-text: #e5e5e5;
+  --streamflix-muted: #808080;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--streamflix-bg);
+  color: var(--streamflix-text);
+  font-family: "Netflix Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Smooth horizontal scroll for rows */
+.content-row-inner {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.content-row-inner::-webkit-scrollbar {
+  display: none;
+}
